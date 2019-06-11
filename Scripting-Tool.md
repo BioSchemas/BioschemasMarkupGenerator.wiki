@@ -1,16 +1,19 @@
 # Scripting Tool 
 
-description of tool
+The Scripting Tool (generateBioschemasFiles.py) uses declarative descriptions of the Bioschemas profiles in conjunction with  additional information (Schema.org and Bioschemas types) to generate the files (JSON-Schema and JSON) required to allow the Web Application to support the users in creation of markup based on the Bioschemas profiles.
 
-## Script Dependencies
-
-PyYAML
-pip install pyyaml
+## Dependencies
 
 Python Version 
 3.6.8 
 
+PyYAML
+pip install pyyaml
+
+
 ConfigFile.ini
+
+
 
 `[Github]`
 `url = https://github.com/BioSchemas/bioschemas.github.io/archive/master.zip`
