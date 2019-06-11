@@ -25,6 +25,8 @@ url = http://bio.sdo-bioschemas-227516.appspot.com/
 url = https://schema.org/
 
 
+How to run
+
 Output
 
 profiles / draft-profiles
