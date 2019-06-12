@@ -2,11 +2,9 @@
 The Scripting Tool (generateBioschemasFiles.py) uses declarative descriptions of the Bioschemas profiles in conjunction with  additional information (Schema.org and Bioschemas types) to generate the files (JSON-Schema and JSON) required to allow the Web Application to support the users in creation of markup based on the Bioschemas profiles.
 
 ## Dependencies
-
 * Python (Version 3.6.8)
 * PyYAML (Version 5.1)
 * Configuration File (ConfigFile.ini)
-
 
 ### Configuration File
 `[Github]` <br/>
@@ -49,6 +47,10 @@ When running the Scripting Tool errors may occur. The following errors are the m
 * Error: addMinimumDefinition for profile: 'Insert Profile Name Here'
     - This error will not be detrimental to the process although a profile that has been reference will not be able to marked up. Typically happens in conjunction with the previous errors createJSONSchema and createJSONTable.
 
+## Testing Generated Files
+* JSON-Schema generated can be easily tested by using an interactive demo provided by JSON-Editor's developers located at: https://json-editor.github.io/json-editor/.
+* Simply copy and paste a JSON-Schema for a profile into the textbox and click "Update Schema".
+* Any errors that occur are displayed in the web browsers console. 
 
 
 
