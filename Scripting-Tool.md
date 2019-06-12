@@ -47,7 +47,7 @@ When running the Scripting Tool errors may occur. The following errors are the m
     - This error is detrimental to the creation of current profile being processed. Typically happens if the definition of the profile does not contain the relevant information e.g mapping information.
     - If this error is encountered the script will be produce erroneous JSON-Schema and JSON files and thus the profiles that encounter this error must be removed from the folders before being deployed.
 * Error: addMinimumDefinition for profile: 'Insert Profile Name Here'
-    - This error will not be detrimental to the process although a profile that has been reference will not be able to marked up. Typically happens in conjunction with the previous errors createJSONSchema and createJSONTable.
+    - This error will not be detrimental to the process although any profiles references within a profile will not be able to marked up. Typically happens in conjunction with the previous errors createJSONSchema and createJSONTable.
 
 ## Testing Generated Files
 * JSON-Schema generated can be easily tested by using an interactive demo provided by JSON-Editor's developers located at: https://json-editor.github.io/json-editor/.
