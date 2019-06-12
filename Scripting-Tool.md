@@ -40,16 +40,16 @@ The Scripting Tool will produce the following folders located in the same folder
 Folders profiles and draft-profiles contain the JSON-Schema of the Bioschemas profiles. <br/>
 Folders tables and draft-tables contain JSON files that contain additional information about the Bioschemas profiles.
 
-## Error Messages
+## Error Messages and Handling
 When running the Scripting Tool errors may occur. The following errors are the most likely to occur:
 * Error: fetchSchemaDescription for Schema.org property: 'Insert Property Name Here'
     - This error will not be detrimental to the process. Typically happens if a Bioschemas type is not listed in types folder and thus thinks it is a Schema.org type.
 * Error:  createJSONSchema / Error: createJSONTable
     - This error is detrimental to the creation of current profile being processed. Typically happens if the definition of the profile does not contain the relevant information e.g mapping information.
+    - If this error is encountered the script will be produce erroneous JSON-Schema and JSON files and thus must be removed from the folders before being deployed.
 * Error: addMinimumDefinition for profile: 'Insert Profile Name Here'
     - This error will not be detrimental to the process although a profile that has been reference will not be able to marked up. Typically happens in conjunction with the previous error stated.
 
-## Handling Errors
 
 
 
