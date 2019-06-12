@@ -4,7 +4,9 @@ The Scripting Tool (generateBioschemasFiles.py) uses declarative descriptions of
 ## Dependencies
 * Python (Version 3.6.8)
 * PyYAML (Version 5.1)
+    - Can be installed using `pip install PyYAML`
 * Configuration File (ConfigFile.ini)
+    - Located in the folder /Scripting-Tool
 
 ### Configuration File
 `[Github]` <br/>
