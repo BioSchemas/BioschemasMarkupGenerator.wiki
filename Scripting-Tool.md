@@ -4,46 +4,52 @@ The Scripting Tool (generateBioschemasFiles.py) uses declarative descriptions of
 
 ## Dependencies
 
-Python Version 
-3.6.8 
-
-PyYAML
-pip install pyyaml
+* Python (Version 3.6.8)
+* PyYAML (Version 5.1)
+* Configuration File (ConfigFile.ini)
 
 
-ConfigFile.ini
+### Configuration File
+`[Github]` <br/>
+`url = https://github.com/BioSchemas/bioschemas.github.io/archive/master.zip`<br/>
+`currentProfilesDirectoryPath = /bioschemas.github.io-master/_specifications/`<br/>
+`currentTypesDirectoryPath = /bioschemas.github.io-master/_types/`<br/>
+`draftProfilesDirectoryPath = /bioschemas.github.io-master/_devSpecs/`<br/>
+`draftTypesDirectoryPath = /bioschemas.github.io-master/_devTypes/`<br/>
 
+`[Bioschemas]`<br/>
+`url = http://bio.sdo-bioschemas-227516.appspot.com/`<br/>
 
-
-`[Github]`
-`url = https://github.com/BioSchemas/bioschemas.github.io/archive/master.zip`
-`currentProfilesDirectoryPath = /bioschemas.github.io-master/_specifications/`
-`currentTypesDirectoryPath = /bioschemas.github.io-master/_types/`
-`draftProfilesDirectoryPath = /bioschemas.github.io-master/_devSpecs/`
-`draftTypesDirectoryPath = /bioschemas.github.io-master/_devTypes/`
-
-`[Bioschemas]`
-`url = http://bio.sdo-bioschemas-227516.appspot.com/`
-
-`[SchemaOrg]`
+`[SchemaOrg]`<br/>
 `url = https://schema.org/`
 
-
-## How to Run
-
+## Usage
+* Fetch the latest release from here: https://github.com/HW-SWeL/BioschemasMarkupGenerator/releases
+* UnZip the Zip file
+* Run the Python script named 'generateBioschemasFiles.py' located in the folder Scripting-Tool
 
 ## Output
+The Scripting Tool will produce the following folders located in the same folder as the Python script  'generateBioschemasFiles.py':
+* Current Profiles
+    - profiles 
+    - tables 
+* Draft Profiles
+    - draft-profiles
+    - draft-tables
 
-profiles / draft-profiles
-
-tables / draft-tables
-
+Folders profiles and draft-profiles contain the JSON-Schema of the Bioschemas profiles. <br/>
+Folders tables and draft-tables contain JSON files that contain additional information about the Bioschemas profiles.
 
 ## Error Messages
+When running the Scripting Tool errors may occur. The following errors are the most likely to occur:
+* Error: fetchSchemaDescription for Schema.org property: 'Insert Property Name Here'
+    - This error will not be detrimental to the process. Typically happens if a Bioschemas type is not listed in types folder and thus thinks it is a Schema.org type.
+* Error:  createJSONSchema / Error: createJSONTable
+    - This error is detrimental to the creation of current profile being processed. Typically happens if the definition of the profile does not contain the relevant information e.g mapping information.
+* Error: addMinimumDefinition for profile: 'Insert Profile Name Here'
+    - This error will not be detrimental to the process although a profile that has been reference will not be able to marked up. Typically happens in conjunction with the previous error stated.
 
-error description - couldnt fetch descriptions not vital 
+## Handling Errors
 
-error jsonschema & error jsontable - fatal error that stopped the tool from creating the files for that profile
 
-error addminimumdefintions - error in which the minimum versions of the profiles could not be added to the profile schema
 
