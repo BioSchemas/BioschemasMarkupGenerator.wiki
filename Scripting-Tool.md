@@ -25,7 +25,7 @@ The Scripting Tool (generateBioschemasFiles.py) uses declarative descriptions of
 ## Usage
 * Fetch the latest release from here: https://github.com/HW-SWeL/BioschemasMarkupGenerator/releases
 * UnZip the Zip file
-* Run the Python script named 'generateBioschemasFiles.py' located in the folder Scripting-Tool
+* Run the Python script named 'generateBioschemasFiles.py' located in the folder /Scripting-Tool
 
 ## Output
 The Scripting Tool will produce the following folders located in the same folder as the Python script  'generateBioschemasFiles.py':
