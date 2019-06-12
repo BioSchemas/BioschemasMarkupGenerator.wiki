@@ -1,3 +1,4 @@
+## Description
 The Scripting Tool (generateBioschemasFiles.py) uses declarative descriptions of the Bioschemas profiles in conjunction with  additional information (Schema.org and Bioschemas types) to generate the files (JSON-Schema and JSON) required to allow the Web Application to support the users in creation of markup based on the Bioschemas profiles.
 
 ## Dependencies
