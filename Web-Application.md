@@ -12,7 +12,7 @@ The following libraries were used to provide the desired functionality:
 * Bootbox.js (http://bootboxjs.com/)
      - Dynamic pop-up modal generation
 * Download.js (http://danml.com/download.html)
-     - Allows files to be create client side using JavaScript
+     - Allows files to be created client side using JavaScript
 
 ## Installation
 * Fetch the latest release from here: https://github.com/HW-SWeL/BioschemasMarkupGenerator/releases
