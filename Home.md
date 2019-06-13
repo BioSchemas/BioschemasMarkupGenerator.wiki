@@ -1,6 +1,6 @@
 Welcome to the BioschemasMarkupGenerator wiki!
 
 
-#DONT DO THIS , ADD TO WIKI
+## Design Decision
 "prov:wasGeneratedBy": "github url of tool"
 "prov:dateGenereated": "date"
