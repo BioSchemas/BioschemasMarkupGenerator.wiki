@@ -15,10 +15,11 @@ The following libraries were used to provide the desired functionality:
      - Allows files to be created client side using JavaScript
 
 ## Installation
-* Fetch the latest release from here: https://github.com/HW-SWeL/BioschemasMarkupGenerator/releases
-* UnZip the Zip file
-* Take the contents of the Web-Application folder and place the contents in the public_html folder of the web server.
-* Update the websiteURL variable to the URL of the web server located in the setup.js file in  folder /libs/bioschemas.
+1. Fetch the latest release from here: https://github.com/HW-SWeL/BioschemasMarkupGenerator/releases
+2. UnZip the Zip file
+3. Update the **websiteURL** variable to the URL of the web server located in the *setup.js* file in  folder `/libs/bioschemas`.
+4. Rename the *Web-Application* folder to whatever name you wish the app to have, e.g., *BioschemasGenerator*
+5. Take the renamed folder and place the contents in the public_html folder of the web server.
 
 ## Updating Bioschemas Profiles
 * Follow the instructions for the Scripting Tool located here: https://github.com/HW-SWeL/BioschemasMarkupGenerator/wiki/Scripting-Tool to generate the updated files
