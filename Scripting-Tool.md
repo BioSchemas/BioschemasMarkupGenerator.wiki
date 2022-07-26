@@ -11,23 +11,28 @@ The Scripting Tool (generateBioschemasFiles.py) uses declarative descriptions of
     - Located in the folder /Scripting-Tool
 
 ### Configuration File
-`[Github]` <br/>
-`url = https://github.com/BioSchemas/bioschemas.github.io/archive/master.zip`<br/>
-`currentProfilesDirectoryPath = /bioschemas.github.io-master/_specifications/`<br/>
-`currentTypesDirectoryPath = /bioschemas.github.io-master/_types/`<br/>
-`draftProfilesDirectoryPath = /bioschemas.github.io-master/_devSpecs/`<br/>
-`draftTypesDirectoryPath = /bioschemas.github.io-master/_devTypes/`<br/>
+```
+[Github]
+url = https://github.com/BioSchemas/bioschemas.github.io/archive/master.zip
+currentProfilesDirectoryPath = /bioschemas.github.io-master/_specifications/
+currentTypesDirectoryPath = /bioschemas.github.io-master/_types/
+draftProfilesDirectoryPath = /bioschemas.github.io-master/_devSpecs/
+draftTypesDirectoryPath = /bioschemas.github.io-master/_devTypes/
 
-`[Bioschemas]`<br/>
-`url = http://bio.sdo-bioschemas-227516.appspot.com/`<br/>
+[Bioschemas]
+url = http://bio.sdo-bioschemas-227516.appspot.com/
 
-`[SchemaOrg]`<br/>
-`url = https://schema.org/`
+[SchemaOrg]
+url = https://schema.org/
+```
 
 ## Usage
 * Fetch the latest release from here: https://github.com/HW-SWeL/BioschemasMarkupGenerator/releases
 * UnZip the Zip file
-* Run the Python script named 'generateBioschemasFiles.py' located in the folder /Scripting-Tool
+* Run the Python script named 'generateBioschemasFiles.py' located in the folder /Scripting-Tool  
+  ```shell
+  ./generateBioschemasFiles.py
+  ```
 
 ## Output
 The Scripting Tool will produce the following four folders located in the same folder as the Python script  'generateBioschemasFiles.py':
