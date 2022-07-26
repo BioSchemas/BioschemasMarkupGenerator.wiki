@@ -14,8 +14,8 @@ The Scripting Tool (generateBioschemasFiles.py) uses declarative descriptions of
 ```
 [Github]
 url = https://github.com/BioSchemas/bioschemas.github.io/archive/master.zip
-currentProfilesDirectoryPath = /bioschemas.github.io-master/_specifications/
-currentTypesDirectoryPath = /bioschemas.github.io-master/_types/
+currentProfilesDirectoryPath = /bioschemas.github.io-master/pages/_profiles/
+currentTypesDirectoryPath = /bioschemas.github.io-master/pages/_types/
 draftProfilesDirectoryPath = /bioschemas.github.io-master/_devSpecs/
 draftTypesDirectoryPath = /bioschemas.github.io-master/_devTypes/
 
